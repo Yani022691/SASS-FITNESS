@@ -1200,6 +1200,7 @@ p, a {
 body {
   color: #0e1516;
   font-family: "Poppins", sans-serif;
+  font-size: 2rem;
   overflow-x: hidden;
   line-height: 1.4;
 }
@@ -1376,7 +1377,7 @@ img {
   margin-bottom: 2rem;
 }
 .title h2 {
-  margin-bottom: 5rem;
+  margin-bottom: 0.5rem;
 }
 
 .header {
