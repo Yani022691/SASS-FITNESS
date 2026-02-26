@@ -4,14 +4,14 @@
 .contactBanner {
   padding: 4rem 0;
   position: relative;
-  &__title {
-    max-width: 50rem;
-    margin-bottom: 2rem;
-    @include mediaQuery(520px) {
-      grid-template-columns: 1fr;
-      text-align: center;
-    }
-  }
+  // &__title {
+  //   max-width: 50rem;
+  //   margin-bottom: 2rem;
+  //   @include mediaQuery(520px) {
+  //     grid-template-columns: 1fr;
+  //     text-align: center;
+  //   }
+  // }
 
   &__wrapper {
     @include gridCustom(1.5fr 1fr, 5rem);
@@ -71,51 +71,51 @@
     }
   }
 }
-.contactFaq {
-  padding: 4rem 0;
-  &__wrapper {
-    display: flex;
-    flex-direction: row;
-    gap: 5rem;
-  }
-  &__left {
-    max-width: 30rem;
-    h2 {
-      margin-bottom: 2rem;
-    }
-  }
-  &__item {
-    border-bottom: 1px solid $clr--gray;
-    padding: 1.5rem 0;
-    &.active {
-      i {
-        transform: rotate (180deg);
-      }
-    }
-    &--question {
-      @include between;
-      cursor: pointer;
-      i {
-        transition: 0.5s ease;
-      }
-    }
-    &--answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: 0.5s ease;
-      .contactFaq__item.active {
-        opacity: 1;
-        margin-top: 1rem;
-        max-height: 1000px;
-      }
-    }
-    &.active {
-      i {
-        transform: rotate 180deg;
-      }
-      .contactFaq__item.answer {
-        max-height: 1000px;
-      }
-    }
-  }
-}
+// .contactFaq {
+//   padding: 4rem 0;
+//   &__wrapper {
+//     display: flex;
+//     flex-direction: row;
+//     gap: 5rem;
+//   }
+//   &__left {
+//     max-width: 30rem;
+//     h2 {
+//       margin-bottom: 2rem;
+//     }
+//   }
+//   &__item {
+//     border-bottom: 1px solid $clr--gray;
+//     padding: 1.5rem 0;
+//     &.active {
+//       i {
+//         transform: rotate (180deg);
+//       }
+//     }
+//     &--question {
+//       @include between;
+//       cursor: pointer;
+//       i {
+//         transition: 0.5s ease;
+//       }
+//     }
+//     &--answer {
+//       max-height: 0;
+//       overflow: hidden;
+//       transition: 0.5s ease;
+//       .contactFaq__item.active {
+//         opacity: 1;
+//         margin-top: 1rem;
+//         max-height: 1000px;
+//       }
+//     }
+//     &.active {
+//       i {
+//         transform: rotate 180deg;
+//       }
+//       .contactFaq__item.answer {
+//         max-height: 1000px;
+//       }
+//     }
+//   }
+// }
