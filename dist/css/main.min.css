@@ -1257,7 +1257,6 @@ fieldset,
 form,
 label,
 input,
-.contactBanner__left form textarea,
 textarea,
 legend,
 table,
@@ -1510,6 +1509,7 @@ img {
 
 .hero {
   padding: 4rem 0;
+  color: #D9964A;
 }
 .hero__wrapper {
   display: grid;
@@ -1528,6 +1528,16 @@ img {
   margin-bottom: 2rem;
 }
 
+.weeklyRecipe {
+  padding: 4rem;
+}
+.weeklyRecipe__wrapper {
+  font-family: "Playfair Display", serif;
+  color: #D9964A;
+  max-width: 10rem;
+  display: flex;
+  flex-direction: row;
+}
 .weeklyRecipe__wrapper .title h2 {
   color: #D9964A;
   font-family: "Playfair Display", serif;
@@ -1535,231 +1545,399 @@ img {
 .weeklyRecipe__wrapper .card {
   background-color: transparent;
   text-align: center;
-  grid-template-rows: 1fr;
-  text-align: center;
+  align-items: center;
 }
-.weeklyRecipe__wrapper .card img {
-  width: 100%;
-  height: 200px;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
-  margin-bottom: 1.5rem;
-}
-.weeklyRecipe__wrapper .card__tag {
-  font-size: 1.2rem;
-  letter-spacing: 2px;
-  color: #D9964A;
-  display: block;
-  margin-bottom: 0.5rem;
-}
-.weeklyRecipe__wrapper .card h3 {
-  font-size: 1.8rem;
-  margin-bottom: 1rem;
-}
-.weeklyRecipe__wrapper .card p {
-  font-size: 1.4rem;
-  color: #777;
-}
-.weeklyRecipe__wrapper .card__details {
-  padding: 1rem 0 0 0;
+.weeklyRecipe__wrapper .slider {
+  display: flex;
+  flex-direction: row;
 }
 
-.aboutBanner {
-  padding: 4rem 0;
+.recipeCollection .container h4 {
+  padding: 2rem 0 2rem 0;
+  font-family: "Playfair Display", serif;
+  color: #D9964A;
 }
-.aboutBanner__top {
+.recipeCollection__wrapper {
+  padding-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4rem;
+  align-items: center;
+}
+@media screen and (max-width: 520px) {
+  .recipeCollection__wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+.recipeCollection__left small {
+  text-transform: uppercase;
+  color: #D9964A;
+}
+.recipeCollection__left h2 {
+  font-family: "Playfair Display", serif;
+  line-height: 4rem;
+  margin: 2rem 0;
+}
+.recipeCollection__left p {
+  margin-bottom: 2rem;
+}
+.recipeCollection__right small {
+  text-transform: uppercase;
+  color: #D9964A;
+}
+.recipeCollection__right h2 {
+  font-family: "Playfair Display", serif;
+  line-height: 4rem;
+  margin: 2rem 0;
+}
+.recipeCollection__right p {
+  margin-bottom: 2rem;
+}
+
+.footer {
+  background-color: #f9e9d7;
+  padding: 2rem 0;
+  color: #666673;
+}
+.footer__wrapper {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 1rem;
 }
-@media screen and (max-width: 520px) {
-  .aboutBanner__top {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
-}
-.aboutBanner__top h1 {
-  line-height: 5rem;
-  margin-top: 2rem;
-}
-.aboutBanner__bottom {
+.footer__wrapper {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-.aboutBanner__bottom--a {
-  grid-area: a;
-  width: 500px;
-  height: 500px;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
-}
-.aboutBanner__bottom--b {
-  grid-area: b;
-}
-.aboutBanner__bottom--b h3 {
-  margin-bottom: 2rem;
-}
-.aboutBanner__bottom--b p {
-  max-width: 40rem;
-}
-.aboutBanner__bottom--c {
-  grid-area: c;
-  width: 100%;
-  height: 700px;
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: center;
-     object-position: center;
-}
-.aboutBanner__bottom {
-  display: grid;
-  grid-template-areas: "a c" "b c";
-  gap: 1rem;
-}
-.aboutBanner .aboutValues {
-  padding: 4rem 0;
-  color: #666673;
-}
-@media screen and (max-width: 520px) {
-  .aboutBanner .aboutValues {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-}
-
-h2 {
-  max-width: 40rem;
-}
-h2__cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
-}
-@media screen and (max-width: 520px) {
-  h2__cards {
-    grid-template-columns: 1fr;
-  }
-}
-h2__cards {
+  flex-direction: column;
   color: #666666;
 }
-
-.cardsIcon {
+.footer__wrapper p {
+  font-size: small;
+}
+.footer__nav ul {
   display: flex;
-  gap: 3rem;
-}
-@media screen and (max-width: 520px) {
-  .cardsIcon {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
-}
-.cardsIcon__wrapper {
-  width: 70rem;
-  margin: 0 auto;
-}
-@media screen and (max-width: 520px) {
-  .cardsIcon__wrapper {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-}
-.cardsIcon .aboutLocation {
-  padding: 6rem;
-}
-.cardsIcon .aboutLocation__map {
-  display: flex;
-  justify-content: center;
   align-items: center;
+  gap: 1.5rem;
+  margin: 0.5rem 0 0.5rem 0;
+}
+.footer__nav ul li a {
+  font-size: medium;
+  color: #666666;
+}
+@media screen and (max-width: 520px) {
+  .footer__nav ul li a {
+    color: #666666;
+  }
+}
+@media screen and (max-width: 520px) {
+  .footer__nav ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background-color: #666673;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s ease;
+    margin-top: 8rem;
+    padding-top: 3rem;
+  }
+}
+@media screen and (max-width: 520px) {
+  .footer__nav.open ul {
+    right: 0;
+    transition: all 0.5s ease;
+    margin-top: 8rem;
+  }
+}
+
+.newsLetter {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.3)), url(../../img/bell_pepper.jpeg);
+  background-size: cover;
+  opacity: 50;
+  justify-items: center;
+  padding: 10rem 0;
   text-align: center;
 }
-@media screen and (max-width: 520px) {
-  .cardsIcon .aboutLocation__map {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-  }
+.newsLetter__wrapper h1 {
+  color: #666673;
+  margin-bottom: 2rem;
+}
+.newsLetter__wrapper p {
+  margin-bottom: 2rem;
+}
+.newsLetter .subscribe-form {
+  display: flex;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.newsLetter .subscribe-form input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+.newsLetter .subscribe-form output {
+  padding: 0 30px;
+  border: none;
+  background: #d8923c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
 }
 
-.contactBanner {
+.aboutBanner {
+  height: 750px;
   padding: 4rem 0;
-  position: relative;
 }
-.contactBanner__wrapper {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 5rem;
+.aboutBanner__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 @media screen and (max-width: 520px) {
-  .contactBanner__wrapper {
+  .aboutBanner__wrapper {
     grid-template-columns: 1fr;
     text-align: center;
   }
 }
-.contactBanner__left form {
+.aboutBanner__left {
   display: flex;
   flex-direction: column;
 }
-.contactBanner__left form input, .contactBanner__left form textarea {
-  margin: 0.5rem 0 2rem;
-  width: 100%;
-  padding: 1rem;
-  background-color: #666666;
+.aboutBanner h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3rem, 7vw, 4.5rem);
+  margin: 2rem 0;
 }
-.contactBanner__left form textarea {
-  height: 10rem;
+
+.info__address {
+  margin-top: 2rem;
 }
-.contactBanner__left form input::-moz-placeholder, .contactBanner__left form textarea::-moz-placeholder {
-  font-family: "Mulish", sans-serif;
-  color: #666673;
+
+.aboutContent__wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  padding-top: 15rem;
+  padding-bottom: 5rem;
 }
-.contactBanner__left form input::placeholder, .contactBanner__left form textarea::placeholder {
-  font-family: "Mulish", sans-serif;
-  color: #666673;
+.aboutContent .title h2 {
+  font-family: "Playfair Display", serif;
 }
-.contactBanner__left form input:focus, .contactBanner__left form textarea:focus,
-.contactBanner__left form input:enabled,
-.contactBanner__left form textarea:enabled {
-  color: #666673;
+.aboutContent .title p {
+  text-align: justify;
 }
-.contactBanner__left--name {
+
+.aboutContent__right-title h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 35px;
+  color: #D9964A;
+}
+
+.recent__items {
   display: flex;
   flex-direction: row;
-  gap: 2rem;
+  gap: 1rem;
+  margin-top: 5rem;
 }
-.contactBanner__right {
-  padding: 4rem;
-  background-color: #666673;
-  border: 1px solid #666666;
-  height: -moz-fit-content;
-  height: fit-content;
-  width: -moz-fit-content;
-  width: fit-content;
+
+.recent__img {
+  width: 120px;
 }
-.contactBanner__right::after {
-  position: absolute;
-  content: " ";
-  display: inline-block;
-  background-color: #666666;
-  width: 40rem;
-  height: 90vh;
-  right: 1rem;
-  bottom: 1rem;
-  z-index: -9;
+
+.star {
+  font-size: 20px;
+  margin-top: 0.5rem;
+  color: #D9964A;
+  margin-bottom: 0.5rem;
 }
-@media screen and (max-width: 520px) {
-  .contactBanner__right::after {
-    display: none;
-  }
+
+.recent__txt h5 {
+  letter-spacing: 1rem;
+  color: #D9964A;
+}
+.recent__txt p {
+  font-family: "Playfair Display", serif;
+  margin-top: 0.5rem;
+}
+
+.contact {
+  padding: 60px 0;
+  background-color: #f9e9d7;
+}
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact img {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.contact-left {
+  flex: 2;
+}
+
+.contact-left h3 {
+  margin-bottom: 10px;
+}
+
+.contact-left p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.contact-left label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.contact-left input,
+.contact-left textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #f9e9d7;
+}
+
+.contact-left button {
+  margin-top: 20px;
+  padding: 10px 30px;
+  background-color: #D9964A;
+  color: #666673;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-right {
+  flex: 1;
+  background-color: #D9964A;
+  color: #f9e9d7;
+  padding: 20px;
+}
+
+.contact-right h3 {
+  margin-bottom: 20px;
+}
+
+.contact-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-right li {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* BASE */
+body {
+  margin: 0;
+  font-family: text- #D9964A;
+  color: #666666;
+  background: #f3f3f3;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header a {
+  text-decoration: none;
+  color: #666666;
+  margin-left: 15px;
+}
+
+/* RECIPE HEADER */
+.recipe-head {
+  background: #f9e9d7;
+  padding: 40px 0;
+}
+
+.recipe-head h1 {
+  font-family: "Playfair Display", serif;
+  margin-bottom: 15px;
+}
+
+.recipe-info {
+  display: flex;
+  gap: 40px;
+}
+
+/* TOP SECTION */
+.recipe-top {
+  padding: 40px 0;
+}
+
+.recipe-flex {
+  display: flex;
+  gap: 40px;
+}
+
+.recipe-img img {
+  width: 500px;
+}
+
+.ingredients-box {
+  background: #D9964A;
+  color: white;
+  padding: 25px;
+  width: 300px;
+}
+
+.ingredients-box ul {
+  padding-left: 20px;
+}
+
+.ingredients-box li {
+  margin-bottom: 10px;
+}
+
+/* DIRECTIONS */
+.directions {
+  padding: 40px 0;
+}
+
+.directions h2 {
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+}
+
+.directions h5 {
+  margin-top: 20px;
+  color: #D9964A;
+}
+
+/* FOOTER */
+.footer {
+  background: #f9e9d7;
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
 }
 
 .tns-outer {

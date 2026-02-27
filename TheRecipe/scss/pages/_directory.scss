@@ -1,0 +1,98 @@
+@use "../abstract/" as *;
+@use "../base/" as *;
+
+
+/* BASE */
+body {
+  margin: 0;
+  font-family: text-$clr--primary;
+  color: $clr--dark;
+  background: #f3f3f3;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header a {
+  text-decoration: none;
+  color: $clr--dark;
+  margin-left: 15px;
+}
+
+/* RECIPE HEADER */
+.recipe-head {
+  background: $clr--secondary;
+  padding: 40px 0;
+}
+
+.recipe-head h1 {
+  font-family: $font-secondary;
+  margin-bottom: 15px;
+}
+
+.recipe-info {
+  display: flex;
+  gap: 40px;
+}
+
+/* TOP SECTION */
+.recipe-top {
+  padding: 40px 0;
+}
+
+.recipe-flex {
+  display: flex;
+  gap: 40px;
+}
+
+.recipe-img img {
+  width: 500px;
+}
+
+.ingredients-box {
+  background: $clr--primary;
+  color: white;
+  padding: 25px;
+  width: 300px;
+}
+
+.ingredients-box ul {
+  padding-left: 20px;
+}
+
+.ingredients-box li {
+  margin-bottom: 10px;
+}
+
+/* DIRECTIONS */
+.directions {
+  padding: 40px 0;
+}
+
+.directions h2 {
+  font-family: $font-secondary;
+  margin-bottom: 20px;
+}
+
+.directions h5 {
+  margin-top: 20px;
+  color: $clr--primary;
+}
+
+/* FOOTER */
+.footer {
+  background: $clr--secondary;
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+}

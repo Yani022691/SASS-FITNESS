@@ -3,14 +3,10 @@
 
 .hero{
   padding: 4rem 0;
-  // color: $clr--light;
+  color: $clr--primary;
   &__wrapper {
     @include gridFixed(2, 1rem);
     align-items: center;
-    // @include mediaQuery(520px) {
-    //   grid-template-columns: 1fr 1fr;
-    //   text-align: center;
-    // }
   }
   &__left {
     small {
@@ -26,26 +22,83 @@
   }
 }
 .weeklyRecipe {
+  padding: 4rem;
+  
   &__wrapper {
+    font-family: $font-secondary;
+    color: $clr--primary;
+   max-width: 10rem;
+    display: flex;
+    flex-direction: row;
     .title h2 {
       color: $clr--primary;
       font-family: $font-secondary;
+       
     }
     .card {
       background-color: transparent;
       text-align: center;
-      grid-template-rows: 1fr;
-          text-align: center;
-    img { @include imgFit(100%, 200px); margin-bottom: 1.5rem; }
-    &__tag { font-size: 1.2rem; letter-spacing: 2px; color: $clr--primary; display: block; margin-bottom: 0.5rem; }
-    h3 { font-size: 1.8rem; margin-bottom: 1rem; }
-    p { font-size: 1.4rem; color: #777; }
-      &__details {
-        padding: 1rem 0 0 0;
-      }
+      align-items: center;
+    }
+    .slider{
+      display: flex;
+    flex-direction: row;
     }
   }
 }
+.recipeCollection {
+ 
+  .container h4 {
+    padding: 2rem 0 2rem 0;
+    font-family: $font-secondary;
+    color: $clr--primary;
+  }
+
+  &__wrapper {
+    padding-bottom: 2rem;
+    @include gridFixed(2, 4rem);
+    align-items: center;
+
+    @include mediaQuery(520px) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+  &__left {
+    small {
+      text-transform: uppercase;
+      color: $clr--primary;
+    }
+    h2 {
+      font-family: $font-secondary;
+     
+      line-height: 4rem;
+      margin: 2rem 0;
+    }
+    p {
+      margin-bottom: 2rem;
+    }
+  }
+  &__right {
+    small {
+      text-transform: uppercase;
+      color: $clr--primary;
+    }
+    h2 {
+      font-family: $font-secondary;
+      // font-size: clamp(3rem, 7vw, 4.5rem);
+      line-height: 4rem;
+      margin: 2rem 0;
+    }
+    p {
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+  // padding: 4rem 0;
+  // color: $clr--light;
+
 // .hero {
 //   padding: 4rem 0;
 //   &__wrapper {
@@ -116,3 +169,104 @@
 //     }
 //   }
 // }
+
+
+.footer {
+  background-color: $clr--secondary;
+  padding: 2rem 0;
+  color: $clr--light;
+  &__wrapper {
+    @include between;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    color: $clr--dark;
+    p {
+      font-size: small;
+    }
+  }
+
+  &__nav {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin: 0.5rem 0 0.5rem 0;
+
+      li a {
+        font-size: medium;
+        color: $clr--dark;
+        @include mediaQuery(520px) {
+          color: $clr--dark;
+        }
+      }
+      @include mediaQuery(520px) {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: $clr--light;
+        display: flex;
+        flex-direction: column;
+        // justify-content: center;
+        align-items: center;
+        transition: 0.3s ease;
+        margin-top: 8rem;
+        padding-top: 3rem;
+      }
+    }
+    @include mediaQuery(520px) {
+      &.open ul {
+        right: 0;
+        transition: all 0.5s ease;
+        margin-top: 8rem;
+      }
+    }
+  }
+}
+
+.newsLetter{
+  background-image: linear-gradient(rgba(255, 255, 255,0.3)), url(../../img/bell_pepper.jpeg);
+  background-size:cover;
+  opacity: 50;
+  justify-items: center;
+  padding: 10rem 0;
+  text-align: center;
+  &__wrapper{
+    h1{
+      color: $clr--light;
+      margin-bottom: 2rem;
+    }
+    p{
+      margin-bottom: 2rem;
+    }
+  }
+    .subscribe-form{
+      display: flex;
+      width: 100%;
+      max-width: 700px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .subscribe-form input{
+      flex: 1;
+      padding: 15px 20px;
+      border: none;
+      font-size: 16px;
+      outline: none;
+      background-color: rgba(255, 255, 255,0.9);
+    }
+    .subscribe-form output{
+      padding: 0 30px;
+      border: none;
+      background: #d8923c;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+  }

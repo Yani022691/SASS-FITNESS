@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HOME - The Recipe</title>
-    <link rel="stylesheet" href="./dist/css/main.min.css" />
+    <title>CONTACT US | The Recipe</title>
+    <link rel="stylesheet" href="../dist/css/main.min.css" />
     <link rel="icon" href=".img/icon.jpg" />
     <link
       rel="stylesheet"
@@ -17,7 +17,7 @@
   </head>
   <body>
     <!-- header -->
-    <header class="header bg--light">
+    <header class="header bg--secondary">
       <div class="container">
         <div class="header__wrapper">
           <div class="header__logo">
@@ -38,24 +38,76 @@
       </div>
     </header>
 
-   
+    <!-- CONTACT SECTION -->
+<section class="contact">
+  <div class="container">
+
+    <h2>Contact Us</h2>
+    <img src="./img/chicken.jpeg" alt="chicken thigh">
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-left">
+        <h3>Let's talk about food</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+        <form>
+          <label>Name</label>
+          <input type="text">
+
+          <label>Email</label>
+          <input type="email">
+
+          <label>Phone</label>
+          <input type="tel">
+
+          <label>Message</label>
+          <textarea rows="6"></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+             </div>
+
+      <!-- RIGHT SIDE -->
+          <div class="contact-right">
+        <h3>Contact Info</h3>
+
+        <ul>
+          <li>
+            <strong>Email:</strong> info@therecipe.com
+                </li>
+                <li>
+            <strong>Phone:</strong> +123 456 789
+          </li>
+           <li>
+            <strong>Address:</strong><br>
+            The Home of TheRecipe <br>
+            75 Ninth Avenue <br>
+            New York, NY 10011
+          </li>
+              </ul>
+
+        </div>
+
+        </div>
+  </div>
+</section>
+
+ 
     <!-- footer -->
-    <footer class="footer bg--dark">
+    <footer class="footer bg">
       <div class="container">
-        <footer class="footer__wrapper">
+        <div class="footer__wrapper">
+          <h4>TheRecipe</h4>
+          <nav class="footer__nav">
+            <ul>
+              <li><a href="./about.html">ABOUT</a></li>
+              <li><a href="./contacts.html">CONTACTS</a></li>
+            </ul>
+          </nav>
           <p>Copyright 2022 All Rights Reserved</p>
-          <!-- <ul class="footer__social">
-            <li>
-              <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="fa-brands fa-twitter"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            </li>
-          </ul> -->
-        </footer>
+        </div>
       </div>
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
@@ -63,3 +115,7 @@
     <script src="./js/toggle.js"></script>
   </body>
 </html>
+
+
+
+

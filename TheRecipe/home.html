@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HOME - The Recipe</title>
-    <link rel="stylesheet" href="./dist/css/main.min.css" />
+    <title>HOME | The Recipe</title>
+    <link rel="stylesheet" href="../dist/css/main.min.css" />
     <link rel="icon" href=".img/icon.jpg" />
     <link
       rel="stylesheet"
@@ -17,9 +17,9 @@
   </head>
   <body>
     <!-- header -->
-    <header class="header bg--light">
+    <header class="header bg--secondary">
       <div class="container">
-        <div class="header__wrapper">
+        <div class="header__wrapper ">
           <div class="header__logo">
             <a href="./home.html"><h4>The Recipe</h4></a>
           </div>
@@ -31,16 +31,16 @@
           </nav>
           <div class="toggle__menu">
             <span></span>
+              <span></span>
             <span></span>
-            <span></span>
-          </div>
+              </div>
         </div>
-      </div>
-    </header>
+       </div>
+          </header>
     <!-- hero -->
-    <section class="hero bg--primary">
-      <div class="container">
-        <div class="hero__wrapper">
+    <section class="hero bg--secondary">
+           <div class="container">
+          <div class="hero__wrapper">
           <div class="hero__left">
             <small class="$clr--primary" >MUST TRY</small>
             <h1>Chicken Thighs with Creamy Mustard Sauce</h1>
@@ -54,10 +54,9 @@
             <div class="hero__right">
               <img src="./img/chicken.jpeg" alt="chicken Thigh" />
             </div>
+              </div>
           </div>
-        </div>
     </section>
-
     <!-- weekly recipe -->
     <section class="weeklyRecipe bg--secondary">
       <div class="container">
@@ -66,23 +65,24 @@
             <h2>Recipe of the week</h2>
             </div>
             <div class="weeklyRecipe__card">
-              <div class="weeklyRecipe__slider">
+               <div class="weeklyRecipe__slider">
                 <!-- 1 -->
                 <div class="card">
                   <img src="./img/pesto_lasagna.jpeg" alt="pasta" />
                   <div class="card__details">
-                  <span>PASTA</span>
+                  <h4>PASTA</h4>
                   <h4>Pesto Lasagna Rolls</h4>
                   <p>
                     Lorem, ipsum dolor sit amet consectetur adipisicing elit.
                     Magni, perspiciatis!
                   </p>
                 </div>
+                </div>
                 <!-- 2 -->
                 <div class="card">
                   <img src="./img/chicken_broccoli.jpeg" alt="vegetable" />
                   <div class="card__details">
-                    <span>VEGETABLES</span>
+                    <h4>VEGETABLES</h4>
                     <h4>Chicken and Brocolli Stir-Fry</h4>
                     <p>
                       Lorem, ipsum dolor sit amet consectetur adipisicing elit.
@@ -94,7 +94,7 @@
                 <div class="card">
                   <img src="./img/lava_cake.jpeg" alt="cake" />
                   <div class="card__details">
-                    <span>CAKES</span>
+                    <h4>CAKES</h4>
                     <h4>Chocolate Lava Cakes</h4>
                     <p>
                       Lorem, ipsum dolor sit amet consectetur adipisicing elit.
@@ -106,7 +106,7 @@
                 <div class="card">
                   <img src="./img/tortilla.jpeg" alt="tortilla" />
                   <div class="card__details">
-                    <span>APPETIZER</span>
+                    <h4>APPETIZER</h4>
                     <h4>Chicken Tortilla Dump Dinner</h4>
                     <p>
                       Lorem, ipsum dolor sit amet consectetur adipisicing elit.
@@ -116,31 +116,110 @@
                 </div>
               </div>
             </div>
-          
+            </div>
+        </div>
+     </section>
+     
+    
+ 
+<!-- Recipe Collection -->
+    <section class="recipeCollection bg--secodary">
+      <div class="container">
+        <h4>Recipe Collection</h4>
+
+        <!-- Apl Crumble -->
+        <div class="recipeCollection__wrapper">
+          <div class="recipeCollection__left">
+            <img src="./img/crumble.jpeg" alt="home-img" />
+          </div>
+          <div class="recipeCollection__right">
+            <small>DESSERT</small>
+            <h2>Crumble Lover's Sheet-Pan Apple Crumble</h2>
+            <p>
+              If you are someone who is always stealing the crumbs off the top
+              of the apple crumble, this recipe is for you. We spread the apples
+              out on a sheet pan to maximize the surface area and upped the
+              chewy oats and crumb topping so that every bite has plenty.
+            </p>
+            <ul class="listButton">
+              <li><a class="btn btn--primary" href="">Read More</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- R Chicken -->
+        <div class="recipeCollection__wrapper">
+          <div class="recipeCollection__left">
+            <small>CHICKEN</small>
+            <h2>Ree's Chicken-Fried Steak ith Gravy</h2>
+            <p>
+              This country classic is full of irresistible flavors and textures
+              - it's crunchy, meaty, a little spicy and smothered with peppery,
+              creamy gravy. Serve it with mashed potatoes for a meal fit for the
+              frontier.
+            </p>
+            <ul class="listButton">
+              <li><a class="btn btn--primary" href="">Read More</a></li>
+            </ul>
+          </div>
+          <div class="recipeCollection__right">
+            <img src="./img/ree's_chicken.jpeg" alt="ree's chicken" />
+          </div>
+        </div>
+
+        <!-- mc&chz -->
+        <div class="recipeCollection__wrapper">
+          <div class="recipeCollection__left">
+            <img src="./img/mac&cheese.jpeg" alt="mac cheese" />
+          </div>
+          <div class="recipeCollection__right">
+            <small>PASTA</small>
+            <h2>5-Ingredient Instant Pot Mac and Cheese</h2>
+            <p>
+              We love multi-purpose kitchen gadgets that make life easier, so
+              that's why the Instant Pot (a slow cooker, pressure cooker and
+              stove-top stand-in, all in one) is a go-to for quick meals.
+              Especially this creamy kid-friendly mac and cheese, which cooks up
+              in no time. And after it's been gobbled up, you'll only have one
+              pot to clean!
+            </p>
+            <ul class="listButton">
+              <li><a class="btn btn--primary" href="">Read More</a></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
-    <!-- footer -->
-    <footer class="footer bg--dark">
+    <!-- newsletter -->
+
+    <section class="newsLetter">
       <div class="container">
-        <footer class="footer__wrapper">
+        <div class="newsLetter__wrapper">
+          <h1>Get our weekly newsletter</h1>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam cumque error sequi aliquid necessitatibus dicta, facilis laborum ab iure unde dolorem, inventore quaerat perferendis doloribus libero a fugiat. Cumque ad ea ratione iure ipsa pariatur. Id, sequi? Modi, tempora recusandae!</p>
+          <form action="" class="subscribe-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- classic collection -->
+
+    <!-- footer -->
+    <footer class="footer ">
+      <div class="container">
+        <div class="footer__wrapper">
+          <h4>TheRecipe</h4>
+          <nav class="footer__nav">
+            <ul>
+              <li><a href="./about.html">ABOUT</a></li>
+              <li><a href="./contacts.html">CONTACTS</a></li>
+            </ul>
+          </nav>
           <p>Copyright 2022 All Rights Reserved</p>
-          <!-- <ul class="footer__social">
-            <li>
-              <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="fa-brands fa-twitter"></i></a>
-            </li>
-            <li>
-              <a href="#"><i class="fa-brands fa-instagram"></i></a>
-            </li>
-          </ul> -->
-        </footer>
+        </div>
       </div>
     </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
-    <script src="./js/slider.js"></script>
-    <script src="./js/toggle.js"></script>
-  </body>
+    </body>
 </html>
